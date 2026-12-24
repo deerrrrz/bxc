@@ -9,5 +9,5 @@
 - **音频适配**（`core/audio_monitor.py`）：macOS 无免权限全局回环输出音量接口，保持零开销静默实现并隐藏无效菜单项。
 
 ## 三、云端与本地构建
-- GitHub Actions 双架构自动编译：`.github/workflows/build-mac.yml`（`macos-15` arm64 + `macos-15-intel` x86_64，含 `codesign --deep --sign -`、`--smoke-test` 真机自检与 `ditto` 符号链接保真压缩）。
+- GitHub Actions 双架构自动编译：`.github/workflows/build-mac.yml`（`macos-26` arm64 + `macos-15-intel` x86_64，含 `codesign --deep --sign -`、`--smoke-test` 真机自检与 `ditto` 符号链接保真压缩）。
 - 本地 Mac 一键脚本：`本地一键打包Mac应用.command`；终端用户放行脚本：`首次打开放行修复.command`。
